@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Educational HTML Content Translator",
+  "description": "An AI-powered, NCERT-aligned educational HTML activity translator that preserves code and translates only pedagogical text, images, and Javascript keys.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
